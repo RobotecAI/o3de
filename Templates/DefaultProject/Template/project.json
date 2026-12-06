@@ -24,7 +24,6 @@
         "AudioSystem",
         "CameraFramework",
         "DebugDraw",
-        "DiffuseProbeGrid",
         "EditorPythonBindings",
         "EMotionFX",
         "GameState",
