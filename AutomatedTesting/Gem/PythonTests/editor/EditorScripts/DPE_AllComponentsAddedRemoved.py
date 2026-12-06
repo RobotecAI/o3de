@@ -95,7 +95,6 @@ graphics_environment_components = [
 
 graphics_lighting_components = [
     "CubeMap Capture",
-    "Diffuse Probe Grid",
     "Directional Light",
     "Global Skylight (IBL)",
     "Light",
