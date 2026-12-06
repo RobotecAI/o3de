@@ -29,9 +29,6 @@ add_subdirectory(scripting)
 ## White Box ##
 add_subdirectory(WhiteBox)
 
-## NvCloth ##
-add_subdirectory(NvCloth)
-
 ## Prefab ##
 add_subdirectory(Prefab)
 
