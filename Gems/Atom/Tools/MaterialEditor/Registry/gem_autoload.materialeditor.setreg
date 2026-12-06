@@ -266,16 +266,6 @@
                     }
                 }
             },
-            "NvCloth": {
-                "Targets": {
-                    "NvCloth.Editor": {
-                        "AutoLoad": false
-                    },
-                    "NvCloth.Editor.Gem": {
-                        "AutoLoad": false
-                    }
-                }
-            },
             "ScriptCanvas": {
                 "Targets": {
                     "ScriptCanvas.Editor": {
