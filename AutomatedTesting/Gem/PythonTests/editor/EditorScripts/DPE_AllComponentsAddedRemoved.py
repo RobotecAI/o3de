@@ -155,7 +155,6 @@ multiplayer_components = [
 ]
 
 physx_components = [
-    "Cloth",
     "PhysX Ball Joint",
     "PhysX Character Controller",
     "PhysX Character Gameplay",
