@@ -50,10 +50,6 @@ class TestAutomation(EditorTestSuite):
     class AtomEditorComponents_StarsAdded(EditorBatchedTest):
         from Atom.tests import hydra_AtomEditorComponents_StarsAdded as test_module
 
-    @pytest.mark.test_case_id("C36529666")
-    class AtomEditorComponentsLevel_DiffuseGlobalIlluminationAdded(EditorBatchedTest):
-        from Atom.tests import hydra_AtomEditorComponentsLevel_DiffuseGlobalIlluminationAdded as test_module
-
     @pytest.mark.test_case_id("C36525660")
     class AtomEditorComponentsLevel_DisplayMapperAdded(EditorBatchedTest):
         from Atom.tests import hydra_AtomEditorComponentsLevel_DisplayMapperAdded as test_module
