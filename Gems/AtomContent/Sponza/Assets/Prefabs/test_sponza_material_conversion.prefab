@@ -139,29 +139,7 @@
                 "Component_[7030857297912025340]": {
                     "$type": "EditorDisabledCompositionComponent",
                     "Id": 7030857297912025340,
-                    "DisabledComponents": [
-                        {
-                            "$type": "AZ::Render::EditorDiffuseProbeGridComponent",
-                            "Id": 1614505811629141904,
-                            "Controller": {
-                                "Configuration": {
-                                    "ProbeSpacing": [
-                                        0.5,
-                                        0.5,
-                                        0.5
-                                    ],
-                                    "Extents": [
-                                        8.0,
-                                        8.0,
-                                        8.0
-                                    ]
-                                }
-                            },
-                            "probeSpacingX": 0.5,
-                            "probeSpacingY": 0.5,
-                            "probeSpacingZ": 0.5
-                        }
-                    ]
+                    "DisabledComponents": []
                 },
                 "Component_[7984183259827618750]": {
                     "$type": "EditorEntitySortComponent",
