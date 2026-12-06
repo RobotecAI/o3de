@@ -46,10 +46,6 @@
                     "Name": "Output",
                     "SlotType": "Output"
                 },
-                {
-                    "Name": "DiffuseProbeGridVisualization",
-                    "SlotType": "Output"
-                },
                 // SwapChain here is only used to reference the frame height and format
                 {
                     "Name": "PipelineOutput",
