@@ -22,7 +22,6 @@ ly_add_target(
     BUILD_DEPENDENCIES
         PRIVATE
             Gem::Atom_Feature_Common.Public
-            Gem::DiffuseProbeGrid.Static
         PUBLIC
             AZ::AzCore
             AZ::AzFramework
