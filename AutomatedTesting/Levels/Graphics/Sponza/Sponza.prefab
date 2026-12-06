@@ -833,51 +833,6 @@
                         ]
                     }
                 },
-                "Component_[3002179259651230640]": {
-                    "$type": "AZ::Render::EditorDiffuseProbeGridComponent",
-                    "Id": 3002179259651230640,
-                    "Controller": {
-                        "Configuration": {
-                            "Extents": [
-                                21.0,
-                                23.0,
-                                16.0
-                            ],
-                            "BakedIrradianceTextureRelativePath": "DiffuseProbeGrids/DiffuseGI_02_A78EEAF4-7CB2-4635-AA6F-2ED677328706_Irradiance_lutrgba16.dds",
-                            "BakedDistanceTextureRelativePath": "DiffuseProbeGrids/DiffuseGI_02_84D0F8A4-AD4F-4FD1-BA26-4803EAD88FE2_Distance_lutrg32f.dds",
-                            "BakedRelocationTextureRelativePath": "DiffuseProbeGrids/DiffuseGI_02_9DC8C208-5327-4F0F-B1DF-C98F7F81F07D_Relocation_lutrgba16f.dds",
-                            "BakedClassificationTextureRelativePath": "DiffuseProbeGrids/DiffuseGI_02_222F1F65-BF31-4E0D-9957-14AE73194A37_Classification_lutr32f.dds",
-                            "BakedIrradianceTextureAsset": {
-                                "assetId": {
-                                    "guid": "{5B66D8B5-E4AE-5571-A551-1D21333519A0}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/diffusegi_02_a78eeaf4-7cb2-4635-aa6f-2ed677328706_irradiance_lutrgba16.dds.streamingimage"
-                            },
-                            "BakedDistanceTextureAsset": {
-                                "assetId": {
-                                    "guid": "{B75364AF-D0AC-5E8C-A3B0-EBAFB063D6C3}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/diffusegi_02_84d0f8a4-ad4f-4fd1-ba26-4803ead88fe2_distance_lutrg32f.dds.streamingimage"
-                            },
-                            "BakedRelocationTextureAsset": {
-                                "assetId": {
-                                    "guid": "{CB803781-B18A-51CE-AF8C-DF24FC48160B}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/diffusegi_02_9dc8c208-5327-4f0f-b1df-c98f7f81f07d_relocation_lutrgba16f.dds.streamingimage"
-                            },
-                            "BakedClassificationTextureAsset": {
-                                "assetId": {
-                                    "guid": "{D4B4F7E6-3B39-58BE-B8E9-7D057EF9A1F9}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/diffusegi_02_222f1f65-bf31-4e0d-9957-14ae73194a37_classification_lutr32f.dds.streamingimage"
-                            }
-                        }
-                    }
-                },
                 "Component_[4937167128415130244]": {
                     "$type": "EditorVisibilityComponent",
                     "Id": 4937167128415130244
@@ -926,51 +881,6 @@
                 "Component_[12209861770686976090]": {
                     "$type": "EditorEntityIconComponent",
                     "Id": 12209861770686976090
-                },
-                "Component_[15353835329112294192]": {
-                    "$type": "AZ::Render::EditorDiffuseProbeGridComponent",
-                    "Id": 15353835329112294192,
-                    "Controller": {
-                        "Configuration": {
-                            "Extents": [
-                                21.0,
-                                23.0,
-                                16.0
-                            ],
-                            "BakedIrradianceTextureRelativePath": "DiffuseProbeGrids/DiffuseGI_01_1B66C428-1D7C-4A53-BC9B-6F23E420FEC0_Irradiance_lutrgba16.dds",
-                            "BakedDistanceTextureRelativePath": "DiffuseProbeGrids/DiffuseGI_01_5A2C9A6B-F914-4D9E-8098-2AD411B69F87_Distance_lutrg32f.dds",
-                            "BakedRelocationTextureRelativePath": "DiffuseProbeGrids/DiffuseGI_01_52D75B1C-90BE-40A8-A874-3376F6B39299_Relocation_lutrgba16f.dds",
-                            "BakedClassificationTextureRelativePath": "DiffuseProbeGrids/DiffuseGI_01_A483018F-78ED-4814-986F-F925B0AA5EF8_Classification_lutr32f.dds",
-                            "BakedIrradianceTextureAsset": {
-                                "assetId": {
-                                    "guid": "{458A2A6C-6DEA-5D69-99B5-49A4F227C0A8}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/diffusegi_01_1b66c428-1d7c-4a53-bc9b-6f23e420fec0_irradiance_lutrgba16.dds.streamingimage"
-                            },
-                            "BakedDistanceTextureAsset": {
-                                "assetId": {
-                                    "guid": "{9CB9A440-9BB1-56CA-B988-35FCF667F993}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/diffusegi_01_5a2c9a6b-f914-4d9e-8098-2ad411b69f87_distance_lutrg32f.dds.streamingimage"
-                            },
-                            "BakedRelocationTextureAsset": {
-                                "assetId": {
-                                    "guid": "{DD6EB8D0-B68D-5AB8-B781-8E702F57C07D}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/diffusegi_01_52d75b1c-90be-40a8-a874-3376f6b39299_relocation_lutrgba16f.dds.streamingimage"
-                            },
-                            "BakedClassificationTextureAsset": {
-                                "assetId": {
-                                    "guid": "{17D2178C-D102-5B11-B54C-A5EB233B570F}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/diffusegi_01_a483018f-78ed-4814-986f-f925b0aa5ef8_classification_lutr32f.dds.streamingimage"
-                            }
-                        }
-                    }
                 },
                 "Component_[15878232015065363455]": {
                     "$type": "EditorAxisAlignedBoxShapeComponent",
