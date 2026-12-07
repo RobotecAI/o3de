@@ -1026,9 +1026,16 @@ def setup_launcher_layout_directory(project_path: pathlib.Path,
             else:
                 shutil.copy(file, export_layout.output_path)
 
+    # Each match keeps its path relative to the project, and a matched directory is copied with its contents
     for project_file_pattern in export_layout.project_file_patterns:
         for file in glob.glob(str(pathlib.PurePath(project_path / project_file_pattern))):
-            shutil.copy(file, export_layout.output_path)
+            file_path = pathlib.Path(file)
+            target_path = export_layout.output_path / file_path.relative_to(project_path)
+            if file_path.is_dir():
+                shutil.copytree(file_path, target_path, dirs_exist_ok=True)
+            else:
+                target_path.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(file_path, target_path)
     
     with open(export_layout.output_path / 'project.json', 'w') as project_json_file:
         json.dump({"project_name": project_name}, project_json_file, ensure_ascii=True)
