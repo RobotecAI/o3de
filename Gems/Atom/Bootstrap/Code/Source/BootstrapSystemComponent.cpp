@@ -366,10 +366,16 @@ namespace AZ
                     // command line arguments into cvars.
                     UpdateCVarsFromCommandLine();
 
+                    // A non-zero mask replaces the platform's default window style, so the title bar and its buttons
+                    // are requested explicitly
                     AzFramework::WindowStyleMasks masks{};
+                    masks.m_platformAgnosticStyleMask = AzFramework::WindowStyleMasks::WINDOW_STYLE_TITLED |
+                        AzFramework::WindowStyleMasks::WINDOW_STYLE_TITLED_MENU | AzFramework::WindowStyleMasks::WINDOW_STYLE_CLOSABLE |
+                        AzFramework::WindowStyleMasks::WINDOW_STYLE_MINIMIZE;
                     if (r_resizable)
                     {
-                        masks.m_platformAgnosticStyleMask |= AzFramework::WindowStyleMasks::WINDOW_STYLE_RESIZEABLE;
+                        masks.m_platformAgnosticStyleMask |=
+                            AzFramework::WindowStyleMasks::WINDOW_STYLE_RESIZEABLE | AzFramework::WindowStyleMasks::WINDOW_STYLE_MAXIMIZE;
                     }
 
                     m_nativeWindow = AZStd::make_unique<AzFramework::NativeWindow>(
